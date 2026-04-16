@@ -1,0 +1,22 @@
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+.gradle-user-home/
+build/
+app/build/
+
+# Local tooling
+.sixth/
+
+# Generated outputs
+*.apk
+*.aab
+app/assets/
+
+# Training/source models not needed for the Android app repo
+*.pt
